@@ -46,13 +46,15 @@ async function ensureOffscreenDocument() {
 function updateIconAndTitle() {
   const weekNumber = getISOWeekNumber(new Date());
   const theme = isDarkMode ? "dark" : "light";
+  const font = "serif";
+
 
   chrome.action.setTitle({
     title: `Current week number is ${weekNumber}`,
   });
 
   chrome.action.setIcon({
-    path: `/assets/icons/numbers/${theme}/${weekNumber}.png`,
+    path: `/assets/themes/${font}/${theme}/53.png`,
   });
 }
 
